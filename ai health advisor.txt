@@ -1,0 +1,27 @@
+# AI Health Advisor (basic)
+# NOTE: This is NOT medical advice – for learning only
+
+print("=== AI HEALTH ADVISOR ===")
+
+age = int(input("Enter your age: "))
+symptom = input("Enter your symptom (fever/cough/headache/stomach pain): ").lower()
+
+advice = ""
+
+if symptom == "fever":
+    if age < 12:
+        advice = "Give plenty of water, check temperature. Consult a doctor if fever lasts more than 1 day."
+    else:
+        advice = "Stay hydrated, take rest, consider paracetamol. Seek help if fever persists."
+elif symptom == "cough":
+    advice = "Drink warm water, avoid cold foods. If cough lasts more than 3 days, see a doctor."
+elif symptom == "headache":
+    advice = "Rest in a quiet place, drink water. If headache continues, get medical advice."
+elif symptom == "stomach pain":
+    advice = "Try light food, avoid oily meals. If pain worsens, consult a doctor."
+else:
+    advice = "Symptom not recognized. Please consult a doctor."
+
+print("\n=== HEALTH SUGGESTION ===")
+print(advice)
+20
